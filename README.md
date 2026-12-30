@@ -1,6 +1,6 @@
 # Xue
 
-Xue (xue-python) is an AI-native enhanced Python distribution from OpenCan.ai, built as a standard CPython fork of 3.15 (regular and free-threaded 3.15t). It ships an extra standard-library package, `xue`, with 11 modules for scientific computing, AI/ML, robotics, and safety-critical programming that stock Python lacks. All existing Python packages work unchanged; performance-critical modules (units, autodiff, tensor) automatically load C-extension backends with AVX2/NEON SIMD and optional CUDA, falling back to pure Python when unavailable.
+Xue (xue-python) is an AI-native enhanced Python distribution from [vernallworks.com](https://vernallworks.com) (Vern AllWorks LLC), built as a standard CPython fork of 3.15 (regular and free-threaded 3.15t). It ships an extra standard-library package, `xue`, with 11 modules for scientific computing, AI/ML, robotics, and safety-critical programming that stock Python lacks. All existing Python packages work unchanged; performance-critical modules (units, autodiff, tensor) automatically load C-extension backends with AVX2/NEON SIMD and optional CUDA, falling back to pure Python when unavailable.
 
 ## Type System & Safety
 
